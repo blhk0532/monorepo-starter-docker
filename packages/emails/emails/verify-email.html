@@ -1,0 +1,50 @@
+---
+bodyClass: bg-slate-50
+preheader: Verify your email address to activate your account
+---
+
+<x-transactional>
+  <a href="https://example.com">
+    <img
+      src="https://raw.githubusercontent.com/mnove/monorepo-starter-graphql/refs/heads/main/apps/dashboard/public/stater-logo192.png"
+      width="70"
+      alt="myTodo"
+    />
+  </a>
+
+  <x-spacer height="24px" />
+
+  <h1 class="m-0 mb-6 text-2xl/8 text-slate-900 font-semibold">
+    Hello @{{ name }},
+  </h1>
+
+  <p class="m-0 mb-6 text-base/6 text-slate-600">
+    We're happy to have you on board! Please verify your email address in order
+    to activate your account:
+  </p>
+
+  <x-button
+    href="@{{ verificationUrl }}"
+    class="bg-slate-950 hover:bg-slate-800"
+  >
+    Verify email
+  </x-button>
+
+  <x-spacer height="24px" />
+
+  <p class="m-0 text-base/6 text-slate-600">
+    Thanks,
+    <br />
+    <span class="font-semibold">myTodo</span>
+  </p>
+
+  <x-divider />
+
+  <p class="m-0 text-xs/5 text-slate-600 mso-break-all">
+    If you're having trouble clicking the "Verify email" button, copy and paste
+    the following URL into your web browser:
+    <a href="@{{ verificationUrl }}" class="text-slate-800 underline"
+      >@{{ verificationUrl }}</a
+    >
+  </p>
+</x-transactional>
